@@ -7,6 +7,12 @@ from dotenv import load_dotenv
 load_dotenv()
 
 def auth_header():
+
+    api_key = os.getenv('api_key')
+
+    if not api_key:
+        raise ValueError("DEV.to API key is missing")
+    
     headers = {
         "api-key": os.getenv('api_key'),
         "Content-Type": "application/json"
@@ -60,7 +66,7 @@ def list_my_article_dev_to():
         return {'message' : response}
 
 def get_article_dev_to(id):
-    status, response = dev('get', '/api/articles/{id}')
+    status, response = dev('get', f'/api/articles/{id}')
 
     if status == 200:
             logging.info(f'Retieved the articles successfully')

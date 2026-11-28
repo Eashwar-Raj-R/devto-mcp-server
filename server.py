@@ -51,7 +51,7 @@ def post_article(title: str, content: str, series: str | None = None,
 def update_article(id :int, title: str, content: str, series: str | None = None,
                  cover_image: str | None = None, canonical_url: str | None = None,
                  description: str | None = None, tags: str | None = None,
-                 published: bool = False):
+                 published: bool = True):
 
     try:
         if id is None:
