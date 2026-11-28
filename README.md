@@ -24,7 +24,7 @@ pip install fastmcp requests python-dotenv
 2. Generate an API key at dev.to → Settings → Extensions.
 3. Create a `.env` file in the project root:
 ```
-api_key=your_devto_api_key
+API_KEY=your_devto_api_key
 ```
  
 4. Run the server:
