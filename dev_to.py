@@ -8,7 +8,7 @@ load_dotenv()
 
 def auth_header():
 
-    api_key = os.getenv('api_key')
+    api_key = os.getenv('API_KEY')
 
     if not api_key:
         raise ValueError("DEV.to API key is missing")
